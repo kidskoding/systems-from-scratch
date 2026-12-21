@@ -1,0 +1,8 @@
+go 1.27.4
+
+use (
+	./byo-google-maps
+	./job-scheduler
+	./kv-store
+	./rate-limiter
+)
