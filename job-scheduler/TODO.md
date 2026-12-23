@@ -23,7 +23,7 @@ Keep tests and benchmarks next to the code they cover. Use the examples under ea
 ### 1.1 Jobs and scheduling (`internal/scheduler/`)
 
 - [x] 1.1.1 - Design a `Job` struct that stores a job's ID, reminder message, and earliest start time.
-- [ ] 1.1.2 - Build a scheduler that creates jobs. Give it a message and a start time. It should assign a unique ID to each new job and keep that ID for the job's lifetime.
+- [x] 1.1.2 - Build a scheduler that creates jobs. Give it a message and a start time. It should assign a unique ID to each new job and keep that ID for the job's lifetime.
 - [ ] 1.1.3 - Validate new reminders. Decide how to handle an empty message, a missing time, and a time in the past. Test each case and make sure rejected reminders leave existing jobs alone.
 
 **Try it.** Create two "Buy groceries" reminders for 5 PM. The messages and times should match, but the IDs should differ. Once jobs can leave the scheduler, check that it never reuses their IDs during the same session.
